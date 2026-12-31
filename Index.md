@@ -12,3 +12,6 @@ All solved problems organized by pattern/category.
 
 ## kadane's
 - [Maximum Sum Circular Subarray](./LeetCode/Medium/Maximum%20Sum%20Circular%20Subarray) - *Medium*
+
+## Bit Manipulation
+- [Minimum Operations to Reduce an Integer to 0](./LeetCode/Medium/Minimum%20Operations%20to%20Reduce%20an%20Integer%20to%200) - *Medium*
