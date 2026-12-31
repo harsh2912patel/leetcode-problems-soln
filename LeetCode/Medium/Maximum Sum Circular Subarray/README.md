@@ -7,7 +7,7 @@
 | **Language** | python3 |
 | **Solved On** | December 31, 2026 |
 | **Link** | [View Problem](https://leetcode.com/problems/maximum-sum-circular-subarray/) |
-| **Runtime** | 52 ms |
+| **Runtime** | 54 ms |
 | **Memory** | 24.3 MB |
 
 ## Problem Description
